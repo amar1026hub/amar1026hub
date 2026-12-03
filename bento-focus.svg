@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="164" viewBox="0 0 960 164" role="img" aria-label="Current Focus and Operator Overview">
+  <defs>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="100%" stop-color="#090e1a"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .tag {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 1.1px;
+    }
+    .card-title {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      font-size: 18px;
+      font-weight: 700;
+      fill: #f8fafc;
+    }
+    .body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      font-size: 13.5px;
+      fill: #94a3b8;
+    }
+    .mono {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 12px;
+      fill: #cbd5e1;
+    }
+    .pulse { animation: p 2s ease-in-out infinite; }
+    @keyframes p { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+  </style>
+
+  <!-- Left Bento Card: Active Build -->
+  <rect x="1" y="1" width="468" height="162" rx="14" fill="url(#cardBg)" stroke="#1e293b" stroke-width="1.3"/>
+  <rect x="1" y="1" width="468" height="3" rx="1.5" fill="#10b981" fill-opacity="0.75"/>
+  <circle cx="26" cy="30" r="4" fill="#34d399" class="pulse"/>
+  <text x="38" y="34" class="tag" fill="#34d399">ACTIVE MISSION</text>
+  <text x="24" y="68" class="card-title">Automation in Traffic Management</text>
+  <text x="24" y="94" class="body">Designing intelligent automation &amp; control systems</text>
+  <text x="24" y="114" class="body">to streamline real-world urban traffic operations.</text>
+  <rect x="24" y="130" width="230" height="20" rx="6" fill="#0f172a" stroke="#1e293b"/>
+  <text x="34" y="144" class="mono">Latest repo: Urban-Air-Quality-Assistant</text>
+
+  <!-- Right Bento Card: Operator Dossier -->
+  <rect x="491" y="1" width="468" height="162" rx="14" fill="url(#cardBg)" stroke="#1e293b" stroke-width="1.3"/>
+  <rect x="491" y="1" width="468" height="3" rx="1.5" fill="#38bdf8" fill-opacity="0.75"/>
+  <circle cx="516" cy="30" r="4" fill="#38bdf8"/>
+  <text x="528" y="34" class="tag" fill="#38bdf8">OPERATOR DOSSIER</text>
+  <text x="514" y="68" class="card-title">Cloud Security &amp; IT Engineering</text>
+  <text x="514" y="94" class="body">Ask me about: Cloud Security, Tech Support &amp; Collabs</text>
+  <text x="514" y="114" class="body">Motto: "I Love Problems and Problems Love Me"</text>
+  <rect x="514" y="130" width="248" height="20" rx="6" fill="#0f172a" stroke="#1e293b"/>
+  <text x="524" y="144" class="mono">Reach out: abareth358@gmail.com</text>
+</svg>
